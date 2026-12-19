@@ -1,0 +1,7 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-dotenv>=1.0
+google-genai>=1.0
+numpy>=1.26,<2
+opencv-python==4.10.0.84
+emotiefflib>=1.1.1
